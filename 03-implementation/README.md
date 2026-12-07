@@ -1,5 +1,6 @@
 # Day 03 – Sales by Match
 
+
 **Problem:** HackerRank – Sales by Match
 
 ## Description

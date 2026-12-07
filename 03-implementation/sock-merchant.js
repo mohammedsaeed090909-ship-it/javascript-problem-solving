@@ -1,5 +1,6 @@
 function sockMerchant(n, ar) {
     // Write your code here
+    
     let frequency = {};
     for (let i =0; i<ar.length; i++){
         let color = ar[i]
